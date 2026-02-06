@@ -195,20 +195,20 @@ def calculate_forces(self, agent_pos, neighbors, target_pos):
 
 ### Advantages of APF
 
-✅ **Reactive**: No planning required, responds immediately to changes  
-✅ **Distributed**: Each drone computes its own forces  
-✅ **Scalable**: O(n) computation per drone for n neighbors  
-✅ **Smooth**: Produces continuous, smooth trajectories  
+ **Reactive**: No planning required, responds immediately to changes  
+ **Distributed**: Each drone computes its own forces  
+ **Scalable**: O(n) computation per drone for n neighbors  
+ **Smooth**: Produces continuous, smooth trajectories  
 
 ### Limitations & Mitigations
 
-❌ **Local Minima**: Can get stuck in equilibrium points  
+ **Local Minima**: Can get stuck in equilibrium points  
    → Mitigation: Random perturbations, formation reconfiguration
 
-❌ **Oscillations**: Forces can cause vibrations near equilibrium  
+ **Oscillations**: Forces can cause vibrations near equilibrium  
    → Mitigation: Velocity damping, max velocity limits
 
-❌ **Narrow Passages**: Strong repulsion can prevent passing through gaps  
+ **Narrow Passages**: Strong repulsion can prevent passing through gaps  
    → Mitigation: Adaptive repulsion strength
 
 ---
